@@ -66,4 +66,4 @@ Everything end to end: the data pipeline and synthetic-data generation, model tr
 
 This repository is a public write-up of my graduation research. The source code, trained models and image dataset live in a private repository. I'm happy to walk through the code, the notebooks and a live demo on request.
 
-**Author:** [Tilahun Goitom](https://github.com/tilahungoito) · [Portfolio](https://tilahungoitomg.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/tilahun-goitom-559401302/) · [Email](mailto:tilahun1goitomg@gmail.com)
+**Author:** [Tilahun Goitom](https://github.com/tilahungoito) · [Portfolio](https://tilahun.pro.et) · [LinkedIn](https://www.linkedin.com/in/tilahun-goitom-559401302/) · [Email](mailto:tilahun1goitomg@gmail.com)
